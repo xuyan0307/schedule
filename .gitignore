@@ -1,0 +1,9 @@
+node_modules
+.npm-cache
+.next
+.env
+.env.local
+prisma/dev.db
+prisma/dev.db-journal
+*.log
+tsconfig.tsbuildinfo
